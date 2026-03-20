@@ -15,6 +15,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Royal Member",
   description: "Exclusive VVIP landing page with premium features and fast transactions.",
+  icons: {
+    icon: "/figma-assets-red/709a517baa8d2812c9c3aea0a145e6a3ed513dac.png",
+    shortcut: "/figma-assets-red/709a517baa8d2812c9c3aea0a145e6a3ed513dac.png",
+    apple: "/figma-assets-red/709a517baa8d2812c9c3aea0a145e6a3ed513dac.png",
+  },
 };
 
 export default function RootLayout({

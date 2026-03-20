@@ -15,6 +15,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "The VVIP Gateway",
   description: "Premium VVIP landing page with fast transactions, secure gameplay, and exclusive member promotions.",
+  icons: {
+    icon: "/figma-assets/99864c830431edc63811ff50de1d1b32209be343.png",
+    shortcut: "/figma-assets/99864c830431edc63811ff50de1d1b32209be343.png",
+    apple: "/figma-assets/99864c830431edc63811ff50de1d1b32209be343.png",
+  },
 };
 
 export default function RootLayout({
