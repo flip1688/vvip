@@ -1,0 +1,257 @@
+function DesktopVvipPink() {
+  const imgBg = "http://localhost:3845/assets/8575ddfe13deae615c38963651aa990c68d7d5b8.png";
+  const imgLogo = "http://localhost:3845/assets/99864c830431edc63811ff50de1d1b32209be343.png";
+  const imgCardGlow = "http://localhost:3845/assets/c81c2e20807538fc6b36feafae1a7689b02378a0.png";
+  const imgLightning = "http://localhost:3845/assets/798e2c5cc8c17cd1586b57feb59a37f3ada8984a.png";
+  const imgPad = "http://localhost:3845/assets/9a0a39a4d4e12074a53b4821f9caf6bca26a92c7.png";
+  const imgShield = "http://localhost:3845/assets/822f91047985bacdac435ec79bb550e3dad075fa.png";
+  const imgDiamond = "http://localhost:3845/assets/87811b037aeb1c94c184a48681c2e570b15492e2.png";
+  const imgSeparator = "http://localhost:3845/assets/7bc6397d76f0fbd825edd5e9d5308a63ee21fc38.png";
+  const imgPromoLeft = "http://localhost:3845/assets/7c99d184022cb59dded477d2c2030150c60e9852.png";
+  const imgPromoRight = "http://localhost:3845/assets/933116db6ed94c2e00565b9d224d7812eb21ab9d.png";
+  const imgMegaphone = "http://localhost:3845/assets/e8856659e5f6845e944855444ff0d19e6b819232.png";
+  const imgStar = "http://localhost:3845/assets/2220ff4a64b7ea1fcb2130ed70940707af0fa486.png";
+  const imgContact = "http://localhost:3845/assets/d666c2bd638c529e07354e67a337c91194513138.png";
+  const imgGift = "http://localhost:3845/assets/8a26750b09cb10f430f91328b7b719d300c8bc99.png";
+  const imgLoginIcon = "http://localhost:3845/assets/a4be536628500ee657c990b5e047ed14cd1e1888.png";
+  const imgLoginGlow = "http://localhost:3845/assets/707ccc108124d369b7db4849c718a335262f6420.png";
+  const imgHero = "http://localhost:3845/assets/fc15779bb35805b570a7ded5e9f2fde4a7eed560.png";
+
+  const tickerContent = (
+    <>
+      <span className="text-[#e6b65c]">ล่าสุด :</span>
+      <span className="mx-4 text-[#fc0]">★ ยินกับคุณ</span>
+      <span className="text-[#d9d9d9]">สมชาย xxx (User Aded454xxx) ถอนเงิน</span>
+      <span className="mx-3 text-[#fc0]">100,000 บาท</span>
+      <span className="mx-4 text-[#fc0]">★ ยินกับคุณ</span>
+      <span className="text-[#d9d9d9]">สมชาย xxx (User Aded454xxx) ถอนเงิน</span>
+      <span className="mx-3 text-[#fc0]">100,000 บาท</span>
+    </>
+  );
+
+  return (
+    <div className="desktop-canvas-wrapper">
+      <div className="desktop-canvas relative h-[1616px] w-[1440px]" data-node-id="66:70" data-name="The vvip pink">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <div className="absolute inset-0" style={{ backgroundImage: "linear-gradient(142.939deg, rgb(0, 0, 0) 0%, rgb(0, 18, 66) 50.503%, rgb(0, 0, 0) 96.345%)" }} />
+          <img alt="" className="absolute size-full max-w-none object-cover opacity-70" src={imgBg} />
+        </div>
+
+        <div className="absolute left-[311px] top-[35px] h-[240px] w-[222px]"><img alt="" className="absolute inset-0 size-full max-w-none object-cover" src={imgLogo} /></div>
+        <div className="absolute left-[602px] top-[48px] h-[550px] w-[825px]"><img alt="" className="absolute inset-0 size-full max-w-none object-cover" src={imgHero} /></div>
+
+        <div
+          className="absolute left-[91px] top-[284px] w-[660px] bg-clip-text text-center font-bold text-[48px] leading-[56px] text-transparent"
+          style={{
+            fontFamily: "Inter, Noto Sans Thai, sans-serif",
+            backgroundImage:
+              "linear-gradient(181.747deg, rgba(255, 255, 255, 0.16) 7.4298%, rgba(255, 255, 255, 0) 106.33%), linear-gradient(100.503deg, rgb(122, 86, 0) 11.99%, rgb(230, 182, 92) 22.798%, rgb(255, 215, 122) 51.718%, rgb(230, 182, 92) 84.638%, rgb(122, 86, 0) 122.61%)",
+          }}
+        >
+          <p className="mb-0">ที่สุดแห่งประสบการณ์</p>
+          <p>ระดับ VVIP ที่คุณคู่ควร</p>
+        </div>
+
+        <div
+          className="absolute left-[212px] top-[494px] h-[68px] w-[419px] rounded-[39px] border-2 border-solid border-[#ffdbc7]"
+          style={{
+            boxShadow: "0px 0px 20px 0px rgba(228,57,183,0.2),0px 0px 18px 0px rgba(252,97,255,0.06),0px 0px 20.2px 0px rgba(233,97,255,0.59)",
+            backgroundColor: "#e439b7",
+          }}
+        />
+        <div className="absolute left-[212px] top-[494px] flex h-[68px] w-[419px] items-center justify-center text-center text-[48px] leading-none text-[#ffcc00]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700 }}>
+          สมัครสมาชิก
+        </div>
+
+        <p className="absolute left-[129px] top-[409px] w-[575px] text-center text-[36px] leading-[normal] text-[#d9d9d9]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 600 }}>
+          มั่นคง ปลอดภัย โอนไว 5 วินาที
+        </p>
+
+        <div className="absolute left-[-22px] top-[598px] h-[255px] w-[1476px] border-2 border-solid border-[rgba(255,97,239,0.33)] bg-black/50" />
+
+        <div className="absolute left-[253px] top-[628.85px] h-[115px] w-[211px]"><img alt="" className="size-full object-cover" src={imgLightning} /></div>
+        <div className="absolute left-[476px] top-[628.85px] h-[128px] w-[193px]"><img alt="" className="size-full object-cover" src={imgShield} /></div>
+        <div className="absolute left-[730px] top-[621.85px] h-[119px] w-[179px]"><img alt="" className="size-full object-cover" src={imgDiamond} /></div>
+        <div className="absolute left-[977px] top-[621.85px] h-[129px] w-[130px]"><img alt="" className="size-full object-cover" src={imgPad} /></div>
+
+        {[229, 455, 686, 917, 1148].map((left) => (
+          <div key={left} className="absolute top-[619.85px] flex items-center justify-center" style={{ left: `${left}px`, width: "18px", height: "202px" }}>
+            <div className="h-[202px] w-[18px]"><img alt="" className="h-full w-full object-fill" src={imgSeparator} /></div>
+          </div>
+        ))}
+
+        {[
+          { title: "ฝาก-ถอนไว", subtitle: "AI อัจฉริยะ 5 วินาที", left: 350.5 },
+          { title: "ปลอดภัย 100%", subtitle: "ข้อมูลเป็นความลับ", left: 580.5 },
+          { title: "บริการ VVIP", subtitle: "ดูแลส่วนตัว 24 ชม.", left: 811 },
+          { title: "เกมครบวงจร", subtitle: "ลิขสิทธิ์แท้ทุกค่าย", left: 1036 },
+        ].map((feature) => (
+          <div key={feature.title} className="absolute top-[735px] text-center" style={{ left: `${feature.left - 115}px`, width: "230px" }}>
+            <p className="text-[32px] leading-[normal] text-[#ffcc00]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>{feature.title}</p>
+            <p className="mt-1 text-[20px] leading-[normal] text-white" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>{feature.subtitle}</p>
+          </div>
+        ))}
+
+        <div className="absolute left-[160px] top-[888px] h-[331px] w-[538px] overflow-hidden rounded-[7px] border border-white"><img alt="" className="size-full object-cover" src={imgPromoLeft} /></div>
+        <div className="absolute left-[741px] top-[888px] h-[331px] w-[538px] overflow-hidden rounded-[7px] border border-white"><img alt="" className="size-full object-cover" src={imgPromoRight} /></div>
+
+        <div className="absolute left-[-13px] top-[1263px] h-[88px] w-[1467px] border-[0.5px] border-solid border-white bg-[rgba(44,0,50,0.7)]" />
+        <div className="absolute left-[136px] top-[1272px] h-[76px] w-[115px]"><img alt="" className="size-full object-cover" src={imgMegaphone} /></div>
+        <div className="absolute left-[332px] top-[1295px] h-[36px] w-[54px]"><img alt="" className="size-full object-cover" src={imgStar} /></div>
+        <div className="absolute left-[1088px] top-[1295px] h-[36px] w-[53px]"><img alt="" className="size-full object-cover" src={imgStar} /></div>
+        <div className="absolute left-[246px] top-[1263px] flex h-[88px] w-[1188px] items-center overflow-hidden">
+          <div className="vvip-marquee-single text-[24px]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>
+            <span className="inline-flex items-center whitespace-nowrap">{tickerContent}</span>
+          </div>
+        </div>
+
+        <div className="absolute left-[71px] top-[1428px] h-[111px] w-[421px] rounded-[11px] border-2 border-solid border-[#641018]" style={{ boxShadow: "0px 0px 5px 0px #ffd076", backgroundImage: "linear-gradient(84.5292deg, rgba(255, 255, 255, 0.16) 0.25262%, rgba(255, 255, 255, 0.082) 52.735%, rgba(255, 255, 255, 0) 99.747%), linear-gradient(116.275deg, rgb(0, 39, 139) 16.52%, rgb(69, 22, 76) 52.413%, rgb(177, 0, 5) 98.033%)" }} />
+        <div className="absolute left-[509px] top-[1429.98px] h-[111px] w-[421px] rounded-[9px] border-2 border-solid border-[#ffd076]" style={{ boxShadow: "0px 0px 5px 0px #ffd076", backgroundImage: "linear-gradient(84.5292deg, rgba(255, 255, 255, 0.16) 0.25262%, rgba(255, 255, 255, 0.082) 52.735%, rgba(255, 255, 255, 0) 99.747%), linear-gradient(96.3826deg, rgb(122, 86, 0) 11.99%, rgb(230, 182, 92) 22.798%, rgb(255, 215, 122) 51.718%, rgb(230, 182, 92) 84.638%, rgb(122, 86, 0) 122.61%)" }} />
+        <div className="absolute left-[954px] top-[1430px] h-[111px] w-[421px] rounded-[15px] border-2 border-solid border-[#84ff76]" style={{ boxShadow: "0px 0px 5px 0px #057a0f", backgroundImage: "linear-gradient(84.5292deg, rgba(255, 255, 255, 0.16) 0.25262%, rgba(255, 255, 255, 0.082) 52.735%, rgba(255, 255, 255, 0) 99.747%), linear-gradient(137.251deg, rgb(0, 73, 6) 12.872%, rgb(0, 73, 6) 25.111%, rgb(5, 122, 15) 56.687%, rgb(0, 73, 6) 92.63%, rgb(0, 73, 6) 125.38%)" }} />
+
+        <p className="absolute left-[71px] top-[1428px] flex h-[111px] w-[421px] items-center justify-center text-center text-[32px] text-white" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700 }}>โปรโมชั่น</p>
+        <p className="absolute left-[509px] top-[1429.98px] flex h-[111px] w-[421px] items-center justify-center text-center text-[36px] text-[#523000]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700 }}>เข้าสู่ระบบ/ทางเข้าเล่น</p>
+        <p className="absolute left-[954px] top-[1430px] flex h-[111px] w-[421px] items-center justify-center text-center text-[32px] text-[#ffcc00]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700 }}>ติดต่อแอดมิน</p>
+
+        <div className="absolute left-[164px] top-[1340px] h-[154px] w-[231px]"><img alt="" className="size-full object-cover" src={imgGift} /></div>
+        <div className="absolute left-[536px] top-[1306px] h-[240px] w-[360px]"><img alt="" className="size-full object-cover" src={imgLoginIcon} /></div>
+        <div className="absolute left-[429px] top-[1218px] h-[398px] w-[597px]"><img alt="" className="size-full object-cover" src={imgLoginGlow} /></div>
+        <div className="absolute left-[984px] top-[1288px] h-[215px] w-[323px] -rotate-12"><img alt="" className="size-full object-cover" src={imgContact} /></div>
+
+        <div className="absolute left-[205px] top-[597.85px] h-[163px] w-[279px]"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+        <div className="absolute left-[430px] top-[600px] h-[163px] w-[279px] rotate-45"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+        <div className="absolute left-[662px] top-[595px] h-[163px] w-[279px] rotate-[4deg]"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+        <div className="absolute left-[897px] top-[590px] h-[163px] w-[279px] -rotate-[36deg]"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+      </div>
+    </div>
+  );
+}
+
+function MobileVvipPink() {
+  const imgBg = "http://localhost:3845/assets/8575ddfe13deae615c38963651aa990c68d7d5b8.png";
+  const imgLogo = "http://localhost:3845/assets/99864c830431edc63811ff50de1d1b32209be343.png";
+  const imgCardGlow = "http://localhost:3845/assets/c81c2e20807538fc6b36feafae1a7689b02378a0.png";
+  const imgPromoLeft = "http://localhost:3845/assets/7c99d184022cb59dded477d2c2030150c60e9852.png";
+  const imgPromoRight = "http://localhost:3845/assets/933116db6ed94c2e00565b9d224d7812eb21ab9d.png";
+  const imgLightning = "http://localhost:3845/assets/798e2c5cc8c17cd1586b57feb59a37f3ada8984a.png";
+  const imgPad = "http://localhost:3845/assets/9a0a39a4d4e12074a53b4821f9caf6bca26a92c7.png";
+  const imgShield = "http://localhost:3845/assets/822f91047985bacdac435ec79bb550e3dad075fa.png";
+  const imgDiamond = "http://localhost:3845/assets/87811b037aeb1c94c184a48681c2e570b15492e2.png";
+  const imgSeparator = "http://localhost:3845/assets/7bc6397d76f0fbd825edd5e9d5308a63ee21fc38.png";
+  const imgGlowLine = "http://localhost:3845/assets/0cee3982b547d7f27359527c3098bd1229383c69.png";
+  const imgMegaphone = "http://localhost:3845/assets/e8856659e5f6845e944855444ff0d19e6b819232.png";
+  const imgStar = "http://localhost:3845/assets/2220ff4a64b7ea1fcb2130ed70940707af0fa486.png";
+  const imgLoginIcon = "http://localhost:3845/assets/a4be536628500ee657c990b5e047ed14cd1e1888.png";
+  const imgLoginGlow = "http://localhost:3845/assets/707ccc108124d369b7db4849c718a335262f6420.png";
+  const imgCards = "http://localhost:3845/assets/45ec669da2c08a6eefdb007b7438a7d87aba78b9.png";
+  const imgContact = "http://localhost:3845/assets/d666c2bd638c529e07354e67a337c91194513138.png";
+  const imgGift = "http://localhost:3845/assets/8a26750b09cb10f430f91328b7b719d300c8bc99.png";
+
+  return (
+    <div
+      className="relative w-full overflow-hidden"
+      style={{
+        height: "max(100vh, calc(100vw * 704 / 402))",
+        backgroundImage:
+          "linear-gradient(159.73deg, rgb(10, 10, 10) 0.94766%, rgb(0, 18, 66) 52.101%, rgb(10, 10, 10) 99.014%), url('http://localhost:3845/assets/8575ddfe13deae615c38963651aa990c68d7d5b8.png')",
+        backgroundSize: "cover",
+        backgroundPosition: "center top",
+        backgroundBlendMode: "soft-light, normal",
+      }}
+    >
+      <div className="mobile-canvas" data-node-id="66:2">
+        <div aria-hidden="true" className="absolute inset-0 pointer-events-none">
+          <img alt="" className="absolute size-full max-w-none object-cover mix-blend-soft-light opacity-70" src={imgBg} />
+        </div>
+
+        <div className="absolute left-[139px] top-[13px] h-[129px] w-[119px]"><img alt="" className="absolute inset-0 size-full object-cover" src={imgLogo} /></div>
+
+        <div className="absolute -left-[76px] -top-[12px] h-[170px] w-[176px] rotate-[40deg]"><img alt="" className="size-full object-cover" src={imgCards} /></div>
+        <div className="absolute left-[297px] -top-[40px] h-[184px] w-[171px] -rotate-[125deg]"><img alt="" className="size-full object-cover" src={imgCards} /></div>
+
+        <div className="absolute left-[31px] top-[142px] w-[342px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-center text-[32px] leading-[36px] text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>
+          <p className="mb-0">ที่สุดแห่งประสบการณ์</p>
+          <p>ระดับ VVIP ที่คุณคู่ควร</p>
+        </div>
+
+        <p className="absolute left-[14px] top-[216px] w-[375px] text-center text-[20px] text-[#d9d9d9]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 600 }}>มั่นคง ปลอดภัย โอนไว 5 วินาที</p>
+
+        <div className="absolute left-1/2 top-[254px] h-[42px] w-[256px] -translate-x-1/2 rounded-[39px] border-2 border-[#ffdbc7]" style={{ boxShadow: "0px 0px 20px 0px rgba(228,57,183,0.2),0px 0px 18px 0px rgba(252,97,255,0.06),0px 0px 20.2px 0px rgba(233,97,255,0.59)", backgroundColor: "#e439b7" }} />
+        <p className="absolute left-1/2 top-[254px] flex h-[42px] w-[256px] -translate-x-1/2 items-center justify-center bg-clip-text text-center text-[28px] leading-none text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700, backgroundImage: "linear-gradient(182.401deg, rgba(255, 255, 255, 0.16) 7.4298%, rgba(255, 255, 255, 0) 106.33%), linear-gradient(97.6786deg, rgb(122, 86, 0) 11.99%, rgb(230, 182, 92) 22.798%, rgb(255, 215, 122) 51.718%, rgb(230, 182, 92) 84.638%, rgb(122, 86, 0) 122.61%)" }}>สมัครสมาชิก</p>
+
+        <div className="absolute -left-[18px] top-[314px] h-[106px] w-[439px] border-2 border-[rgba(255,97,239,0.33)] bg-black/50" />
+        <div className="absolute left-[-3px] top-[314px] h-[68px] w-[116px]"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+        <div className="absolute left-[90px] top-[307px] h-[68px] w-[116px] rotate-45"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+        <div className="absolute left-[186px] top-[309px] h-[68px] w-[116px] rotate-[4deg]"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+        <div className="absolute left-[281px] top-[309px] h-[68px] w-[116px] -rotate-[36deg]"><img alt="" className="size-full object-cover" src={imgCardGlow} /></div>
+
+        <div className="absolute left-[17px] top-[327px] h-[48px] w-[87px]"><img alt="" className="size-full object-cover" src={imgLightning} /></div>
+        <div className="absolute left-[110px] top-[327px] h-[53px] w-[80px]"><img alt="" className="size-full object-cover" src={imgShield} /></div>
+        <div className="absolute left-[215px] top-[324px] h-[50px] w-[74px]"><img alt="" className="size-full object-cover" src={imgDiamond} /></div>
+        <div className="absolute left-[318px] top-[324px] size-[54px]"><img alt="" className="size-full object-cover" src={imgPad} /></div>
+
+        {[7, 101, 197, 293, 389].map((left) => (
+          <div key={left} className="absolute top-[323px] flex h-[83px] w-[7px] items-center justify-center" style={{ left }}><div className="h-[83px] w-[7px]"><img alt="" className="h-full w-full object-fill" src={imgSeparator} /></div></div>
+        ))}
+
+        <p className="absolute left-[10px] top-[371px] w-[95px] text-center text-[14px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>ฝาก-ถอนไว</p>
+        <p className="absolute left-[105px] top-[374px] w-[96px] text-center text-[12px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>ปลอดภัย 100%</p>
+        <p className="absolute left-[201px] top-[371px] w-[96px] text-center text-[14px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>บริการ VVIP</p>
+        <p className="absolute left-[297px] top-[371px] w-[91px] text-center text-[14px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>เกมครบวงจร</p>
+
+        <p className="absolute left-[10px] top-[392px] w-[95px] text-center text-[10px] text-white" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 300 }}>AI อัจฉริยะ 5 วินาที</p>
+        <p className="absolute left-[105px] top-[392px] w-[96px] text-center text-[10px] text-white" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 300 }}>ข้อมูลเป็นความลับ</p>
+        <p className="absolute left-[201px] top-[392px] w-[96px] text-center text-[10px] text-white" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 300 }}>ดูแลส่วนตัว 24 ชม.</p>
+        <p className="absolute left-[297px] top-[392px] w-[96px] text-center text-[10px] text-white" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 300 }}>ลิขสิทธิ์แท้ทุกค่าย</p>
+
+        <div className="absolute left-[68px] top-[298px] h-[39px] w-[266px] mix-blend-plus-lighter"><img alt="" className="size-full object-cover" src={imgGlowLine} /></div>
+        <div className="absolute left-[68px] top-[402px] h-[39px] w-[266px] mix-blend-plus-lighter"><img alt="" className="size-full object-cover" src={imgGlowLine} /></div>
+
+        <div className="absolute left-[10px] top-[437px] h-[113px] w-[184px] overflow-hidden rounded-[7px] border border-white"><img alt="" className="size-full object-cover" src={imgPromoLeft} /></div>
+        <div className="absolute left-[209px] top-[437px] h-[113px] w-[184px] overflow-hidden rounded-[7px] border border-white"><img alt="" className="size-full object-cover" src={imgPromoRight} /></div>
+
+        <div className="absolute -left-[9px] top-[567px] h-[45px] w-[419px] border border-[#ffd77a] bg-[#2c0032]" />
+        <div className="absolute left-[131px] top-[558px] h-[21px] w-[141px] mix-blend-plus-lighter"><img alt="" className="size-full object-cover" src={imgGlowLine} /></div>
+        <div className="absolute left-[131px] top-[603px] h-[21px] w-[141px] mix-blend-plus-lighter"><img alt="" className="size-full object-cover" src={imgGlowLine} /></div>
+
+        <div className="absolute -left-[3px] top-[570px] h-[39px] w-[58px]"><img alt="" className="size-full object-cover" src={imgMegaphone} /></div>
+        <p className="absolute left-[46px] top-[581px] w-[29px] text-[12px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif" }}>ล่าสุด</p>
+        <p className="absolute left-[77px] top-[569px] text-[24px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 300 }}>:</p>
+
+        <div className="absolute left-[79px] top-[583px] h-[16px] w-[24px]"><img alt="" className="size-full object-cover" src={imgStar} /></div>
+        <div className="absolute left-[366px] top-[583px] h-[16px] w-[24px]"><img alt="" className="size-full object-cover" src={imgStar} /></div>
+        <p className="absolute left-[99px] top-[583px] w-[48px] text-[10px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>ยินกับคุณ</p>
+        <p className="absolute left-[143px] top-[583px] w-[137px] text-[10px] text-[#d9d9d9]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>สมชาย xxx <span style={{ fontWeight: 300 }}>(User Aded454xxx)</span></p>
+        <p className="absolute left-[278px] top-[583px] w-[35px] text-[10px] text-[#d9d9d9]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>ถอนเงิน</p>
+        <p className="absolute left-[312px] top-[583px] w-[61px] text-[10px] bg-gradient-to-r from-[#b57e10] via-[#e6b65c] to-[#cd9309] bg-clip-text text-transparent" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 500 }}>100,000 บาท</p>
+
+        <div className="absolute left-[11px] top-[636px] h-[50px] w-[87px] rounded-[8px] border-2 border-[#641018]" style={{ boxShadow: "0px 0px 5px 0px #ffd076", backgroundImage: "linear-gradient(87.4841deg, rgba(255, 255, 255, 0.16) 0.25262%, rgba(255, 255, 255, 0.082) 52.735%, rgba(255, 255, 255, 0) 99.747%), linear-gradient(102.761deg, rgb(0, 39, 139) 16.52%, rgb(69, 22, 76) 52.413%, rgb(177, 0, 5) 98.033%)" }} />
+        <div className="absolute left-[106px] top-[636px] h-[50px] w-[190px] rounded-[9px] border-2 border-[#ffd076]" style={{ boxShadow: "0px 0px 5px 0px #ffd076", backgroundImage: "linear-gradient(84.5188deg, rgba(255, 255, 255, 0.16) 0.25262%, rgba(255, 255, 255, 0.082) 52.735%, rgba(255, 255, 255, 0) 99.747%), linear-gradient(96.3947deg, rgb(122, 86, 0) 11.99%, rgb(230, 182, 92) 22.798%, rgb(255, 215, 122) 51.718%, rgb(230, 182, 92) 84.638%, rgb(122, 86, 0) 122.61%)" }} />
+        <div className="absolute left-[303px] top-[636px] h-[50px] w-[87px] rounded-[8px] border-2 border-[#84ff76]" style={{ boxShadow: "0px 0px 5px 0px #057a0f", backgroundImage: "linear-gradient(87.4841deg, rgba(255, 255, 255, 0.16) 0.25262%, rgba(255, 255, 255, 0.082) 52.735%, rgba(255, 255, 255, 0) 99.747%), linear-gradient(116.395deg, rgb(0, 73, 6) 12.872%, rgb(0, 73, 6) 25.111%, rgb(5, 122, 15) 56.687%, rgb(0, 73, 6) 92.63%, rgb(0, 73, 6) 125.38%)" }} />
+
+        <div className="absolute left-[12px] top-[607px] h-[58px] w-[87px]"><img alt="" className="size-full object-cover" src={imgGift} /></div>
+        <div className="absolute left-[81px] top-[545px] h-[171px] w-[256px]"><img alt="" className="size-full object-cover" src={imgLoginGlow} /></div>
+        <div className="absolute left-[127px] top-[583px] h-[103px] w-[154px]"><img alt="" className="size-full object-cover" src={imgLoginIcon} /></div>
+        <div className="absolute left-[292px] top-[602px] h-[73px] w-[109px] -rotate-12"><img alt="" className="size-full object-cover" src={imgContact} /></div>
+
+        <p className="absolute left-[17px] top-[664px] w-[74px] text-center text-[14px] text-white" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700 }}>โปรโมชั่น</p>
+        <p className="absolute left-[119px] top-[654px] w-[165px] text-center text-[16px] text-[#523000]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700 }}>เข้าสู่ระบบ/ทางเข้าเล่น</p>
+        <p className="absolute left-[311px] top-[659px] w-[71px] text-center text-[14px] text-[#ffcc00]" style={{ fontFamily: "Kanit, sans-serif", fontWeight: 700 }}>ติดต่อแอดมิน</p>
+      </div>
+    </div>
+  );
+}
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-black">
+      <section className="block w-full overflow-hidden lg:hidden">
+        <MobileVvipPink />
+      </section>
+
+      <section className="hidden w-full overflow-hidden bg-black lg:block">
+        <DesktopVvipPink />
+      </section>
+    </main>
+  );
+}
